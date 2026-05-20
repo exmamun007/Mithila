@@ -13,14 +13,13 @@
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
   "nickNameBot": "𝐘𝐎𝐔𝐑 ♲︎︎︎ 𝐁𝐁𝐙 ♡︎♥︎",
-  "prefix": "✓",
+  "prefix": "-",
   "adminOnly": {
     "enable": false,
     "ignoreCommand": []
   },
   "adminBot": [
-    "61589546816594",
-    "61584785056263"
+    "61590172617870"
   ],
   "reactUnsend": {
     "enable": true,
@@ -153,7 +152,7 @@
     "notes": "Docs: https://github.com/ntkhang03/fb-chat-api/blob/master/DOCS.md#apisetoptionsoptions"
   },
   "noPrefix": {
-    "enable": true,
-    "notes": "true = only bot admins can use commands without prefix | false = everyone must use prefix"
+    "enable": false,
+    "notes": "false = only bot admins can use commands without prefix | false = everyone must use prefix"
   }
 }
